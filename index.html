@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mamasuka</title>
+    <link rel="icon" type="image/png" href="logo.svg">
+    <link rel="stylesheet" href="https://unpkg.com/swiper@8/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" 
+integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <nav>
+            <ul>
+        <li><a href="#">Home</a></li>
+
+        <!-- Dropdown Produk -->
+        <li class="dropdown">
+          <a href="#">Products ▾</a>
+          <div class="dropdown-content">
+            <a href="saku-ori.html">Nori Saku</a>
+            <a href="saku-hot.html">Nori Saku Hot</a>
+            <a href="gim-bori-ori.html">Gim Bori Crispy</a>
+            <a href="gim-bori-tabur-ori.html">Gim Bori Tabur</a>
+            <a href="rumput-panggang-ori.html">Rumput Laut Panggang</a>
+          </div>
+        </li>
+      </ul>
+            <img src="logo.svg" alt="">
+        </nav>
+
+        <div class="main-content">
+
+            <div class="image-pista">
+                <div class="swiper mySwiper">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide"><img src="saku ori.jpg" alt=""></div>
+                        <div class="swiper-slide"><img src="saku hot.jpg" alt=""></div>
+                        <div class="swiper-slide"><img src="gim bori ori.jpg" alt=""></div>
+                        <div class="swiper-slide"><img src="gim bori tabur ori.png" alt=""></div>
+                        <div class="swiper-slide"><img src="rumput panggang ori.png" alt=""></div>    
+                    </div> 
+                </div>
+            </div>
+            <div class="main-text">
+                <h1>Mamasuka</h1>
+                <p>Makanan pilihan seorang ibu untuk suami dan anak tercinta. Ungkapan kasih sayang seorang ibu kepada keluarga tercinta. Makanan terbaik pilihan seorang Ibu bagi seluruh keluarga. Kelezatan sejati pilihan Ibu bijaksana.</p>
+            </div>
+        </div>
+
+        <div class="right">
+            <div class="box">
+                <div class="image">
+                    <img src="img4.png" alt="">
+                </div>
+                <div class="inner-box">
+                    <h3>Sehat</h3>
+                    <p>Produk kami dibuat dari bahan alami tanpa pengawet.</p>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image">
+                    <img src="img5.png" alt="">
+                </div>
+                <div class="inner-box">
+                    <h3>Harga Terjangkau</h3>
+                    <p>Menawarkan harga yang terjangkau.</p>
+                </div>
+            </div>
+            <div class="box">
+                <div class="image">
+                    <img src="img6.png" alt="">
+                </div>
+                <div class="inner-box">
+                    <h3>Certified</h3>
+                    <p>Seluruh produk telah bersertifikat BPOM dan Halal.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="social-links">
+            <a href="https://www.instagram.com/mamasukaindonesia?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw=="><i class="fab fa-instagram"></i></a>
+            <i class="fab fa-tiktok"></i>
+            <i class="fab fa-amazon"></i>
+            <i class="fab fa-whatsapp"></i>
+        </div>
+    </div>
+    <script src="https://unpkg.com/swiper@8/swiper-bundle.min.js"></script>
+    <!-- Initialize Swiper -->
+    <script>
+    var swiper = new Swiper(".mySwiper", {
+      slidesPerView: 1,
+      spaceBetween: 30,
+      loop: true,
+      autoplay: {
+        delay: 2000, // 2 detik
+        disableOnInteraction: false, // tetap berjalan meski user swipe manual
+      },
+      speed: 800 // durasi transisi antar slide (optional, biar halus)
+    });
+</script>
+
+</body>
+
+</html>
